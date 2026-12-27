@@ -12,6 +12,12 @@ PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
 RandomNumbers = "e6cf234a-135c-5ec9-84dd-332b85af5143"
 SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
 
+[weakdeps]
+StochasticDiffEq = "789caeaf-c7a9-5a7d-9973-96adeb23e2a0"
+
+[extensions]
+DiffEqFinancialStochasticDiffEqExt = "StochasticDiffEq"
+
 [compat]
 DiffEqBase = "7.5"
 DiffEqNoiseProcess = "5.32"
