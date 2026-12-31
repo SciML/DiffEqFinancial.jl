@@ -136,10 +136,10 @@ version = "1.11.0"
 
 [[deps.BracketingNonlinearSolve]]
 deps = ["ADTypes", "CommonSolve", "ConcreteStructs", "DifferentiationInterface", "FiniteDiff", "NonlinearSolveBase", "PrecompileTools", "Reexport", "SciMLBase", "SciMLLogging"]
-git-tree-sha1 = "4ba31e8e2a3b9d59db38d59df6e840f6e0b1bdd2"
+git-tree-sha1 = "9283914fb367c4aa77f9fad404c4dd681027a5b3"
 registries = "General"
 uuid = "70df07ce-3d50-431d-a3e7-ca6ddb60ac1e"
-version = "1.17.0"
+version = "1.17.1"
 
     [deps.BracketingNonlinearSolve.extensions]
     BracketingNonlinearSolveChainRulesCoreExt = ["ChainRulesCore", "ForwardDiff"]
@@ -289,7 +289,7 @@ version = "7.23.6"
 deps = ["DiffEqBase", "DiffEqNoiseProcess", "Distributions", "Markdown", "PrecompileTools", "RandomNumbers", "SciMLBase"]
 path = "/home/runner/_work/DiffEqFinancial.jl/DiffEqFinancial.jl"
 uuid = "5a0ffddc-d203-54b0-88ba-2c03c0fc2e67"
-version = "2.11.3"
+version = "2.12.0"
 
     [deps.DiffEqFinancial.extensions]
     DiffEqFinancialStochasticDiffEqExt = "StochasticDiffEq"
